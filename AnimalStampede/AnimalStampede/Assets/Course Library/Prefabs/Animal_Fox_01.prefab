@@ -840,6 +840,8 @@ GameObject:
   - component: {fileID: 2369119361505186044}
   - component: {fileID: 8134484655093702222}
   - component: {fileID: 5950911043139292026}
+  - component: {fileID: 880213274344180568}
+  - component: {fileID: 3890719480092802251}
   m_Layer: 0
   m_Name: Animal_Fox_01
   m_TagString: Untagged
@@ -921,6 +923,39 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: afcb2fe374a7e54449d575e1662e694d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestroyOutOfBounds
+--- !u!65 &880213274344180568
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6141073656900927721}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.075748615, y: 0.22372976, z: 0.288081}
+  m_Center: {x: 0.0020827414, y: 0.09534275, z: 0.013578034}
+--- !u!114 &3890719480092802251
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6141073656900927721}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 42b4e13d7765f2547a309dca320f7716, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DetectColiision
 --- !u!1 &7718324222850656579
 GameObject:
   m_ObjectHideFlags: 0
